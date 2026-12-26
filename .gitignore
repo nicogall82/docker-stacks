@@ -1,0 +1,9 @@
+# nicogall82/docker-stacks
+tmp/
+*.bak
+.DS_Store
+*.swo
+.cache/
+.direnv/
+.env
+data/
